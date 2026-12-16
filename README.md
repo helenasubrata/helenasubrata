@@ -29,14 +29,6 @@
 
 ---
 
-## 🛠️ Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
-</p>
-
----
-
 ## 🚀 Current Focus
 
 - 👾 Building my GitHub portfolio
